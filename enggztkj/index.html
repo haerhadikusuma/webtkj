@@ -1,0 +1,2113 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>enggztkj- Teknik Aplikasi dan Jaringan Indonesia</title>
+    <link rel="stylesheet" href="style.css" />
+    <!--link manifest.json-->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2196f3" />
+    <!-- Font Awesome untuk icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ========== LOADING SCREEN ========== -->
+    <div id="loading-screen">
+      <div class="loader-container">
+        <div class="loader-logo">
+          <img src="logo1.png" alt="logo1" />
+        </div>
+        <div class="loader-text">ENGGZTKJ</div>
+        <div class="loader-bar">
+          <div class="loader-progress"></div>
+        </div>
+        <div class="loader-subtitle">Memuat Platform Belajar...</div>
+      </div>
+    </div>
+
+    <!-- ========== NOTIFICATION TOAST ========== -->
+    <div id="toast-container"></div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">
+          <span class="logo-icon"></span>
+          <div class="logo-icon">
+            <img src="logo2.png" alt="logo2" />
+          </div>
+          <span class="logo-text">enggztkj</span>
+        </a>
+
+        <!-- Hamburger Menu (Mobile) -->
+        <button id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul id="nav-menu">
+          <li>
+            <a href="#home" class="nav-link active"
+              ><i class="fas fa-home"></i> Home</a
+            >
+          </li>
+          <li>
+            <a href="#materi" class="nav-link"
+              ><i class="fas fa-book"></i> Materi</a
+            >
+          </li>
+          <li>
+            <a href="#simulasi" class="nav-link"
+              ><i class="fas fa-flask"></i> Simulasi</a
+            >
+          </li>
+          <li>
+            <a href="#quiz" class="nav-link"
+              ><i class="fas fa-question-circle"></i> Quiz</a
+            >
+          </li>
+          <li>
+            <a href="#tentang" class="nav-link"
+              ><i class="fas fa-info-circle"></i> Tentang</a
+            >
+          </li>
+          <li>
+            <a href="#kontak" class="nav-link"
+              ><i class="fas fa-envelope"></i> Kontak</a
+            >
+          </li>
+          <li>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode">
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ========== HALAMAN HOME ========== -->
+    <section id="home" class="section">
+      <div class="hero">
+        <div class="hero-bg-animation">
+          <div class="floating-element">
+            <i class="fas fa-network-wired"></i>
+          </div>
+          <div class="floating-element"><i class="fas fa-server"></i></div>
+          <div class="floating-element"><i class="fas fa-wifi"></i></div>
+          <div class="floating-element"><i class="fas fa-laptop-code"></i></div>
+          <div class="floating-element"><i class="fas fa-shield-alt"></i></div>
+          <div class="floating-element"><i class="fas fa-code"></i></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-graduation-cap"></i> Platform Belajar SMK TKJ
+          </div>
+          <h1 class="hero-title">
+            Selamat Datang di<br />
+            <span class="gradient-text">ENGGZTKJ</span>
+          </h1>
+          <p class="hero-subtitle">
+            <span class="full-name">Teknik Aplikasi dan Jaringan Indonesia</span
+            ><br />
+            Platform Belajar TKJ dari Nol sampai Mahir 🚀
+          </p>
+          <div class="hero-buttons">
+            <a href="#materi" class="btn btn-primary">
+              <i class="fas fa-rocket"></i> Mulai Belajar
+            </a>
+            <a href="#simulasi" class="btn btn-secondary">
+              <i class="fas fa-play-circle"></i> Coba Simulasi
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">7+</span>
+              <span class="stat-label">Kategori Materi</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">Materi Lengkap</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Tools Simulasi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-illustration">
+          <div class="network-diagram">
+            <div class="node node-laptop">
+              <i class="fas fa-laptop"></i>
+              <span>Client</span>
+            </div>
+            <div class="connection-line line-1"></div>
+            <div class="node node-switch">
+              <i class="fas fa-exchange-alt"></i>
+              <span>Switch</span>
+            </div>
+            <div class="connection-line line-2"></div>
+            <div class="node node-router">
+              <i class="fas fa-route"></i>
+              <span>Router</span>
+            </div>
+            <div class="connection-line line-3"></div>
+            <div class="node node-server">
+              <i class="fas fa-server"></i>
+              <span>Server</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fitur Overview -->
+      <div class="features-overview">
+        <div class="container">
+          <h2 class="section-title">
+            Kenapa Belajar di <span class="gradient-text">ENGGZTKJ</span>?
+          </h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+              <h3>Materi Lengkap</h3>
+              <p>
+                Dari dasar komputer sampai konfigurasi server, semua ada dan
+                terstruktur.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-flask"></i></div>
+              <h3>Simulasi Interaktif</h3>
+              <p>
+                Coba langsung kalkulasi IP, subnetting, dan simulasi jaringan
+                nyata.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-trophy"></i></div>
+              <h3>Quiz & Evaluasi</h3>
+              <p>
+                Uji pemahaman dengan quiz interaktif dan dapatkan skor otomatis.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+              <h3>Responsive</h3>
+              <p>
+                Belajar kapan saja, di mana saja. Bisa dibuka di HP maupun
+                laptop.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HALAMAN MATERI ========== -->
+    <section id="materi" class="section">
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-book"></i> Materi Pembelajaran
+        </h2>
+        <p class="section-subtitle">
+          Pilih kategori materi yang ingin kamu pelajari
+        </p>
+
+        <!-- Kategori Tabs -->
+        <div class="materi-tabs">
+          <button class="tab-btn active" data-tab="dasar-komputer">
+            <i class="fas fa-desktop"></i> Dasar Komputer
+          </button>
+          <button class="tab-btn" data-tab="jaringan">
+            <i class="fas fa-network-wired"></i> Jaringan Komputer
+          </button>
+          <button class="tab-btn" data-tab="ip-subnet">
+            <i class="fas fa-globe"></i> IP & Subnetting
+          </button>
+          <button class="tab-btn" data-tab="routing">
+            <i class="fas fa-route"></i> Routing
+          </button>
+          <button class="tab-btn" data-tab="server">
+            <i class="fas fa-server"></i> Server
+          </button>
+          <button class="tab-btn" data-tab="keamanan">
+            <i class="fas fa-shield-alt"></i> Keamanan
+          </button>
+          <button class="tab-btn" data-tab="troubleshooting">
+            <i class="fas fa-wrench"></i> Troubleshooting
+          </button>
+        </div>
+
+        <!-- Konten Materi -->
+        <div class="materi-content">
+          <!-- MATERI: Dasar Komputer -->
+          <div class="materi-panel active" id="panel-dasar-komputer">
+            <div class="materi-header">
+              <h3><i class="fas fa-desktop"></i> Dasar Komputer</h3>
+              <p>Pengenalan komponen komputer dan fungsinya</p>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>1. Pengenalan Hardware Komputer</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>Hardware</strong> adalah komponen fisik yang menyusun
+                  sebuah komputer. Berikut adalah komponen utama:
+                </p>
+
+                <div class="hardware-grid">
+                  <div class="hw-item">
+                    <i class="fas fa-microchip"></i>
+                    <h5>CPU (Processor)</h5>
+                    <p>
+                      "Otak" komputer yang memproses semua instruksi dan
+                      perhitungan. Contoh: Intel Core i5, AMD Ryzen 5.
+                    </p>
+                  </div>
+                  <div class="hw-item">
+                    <i class="fas fa-memory"></i>
+                    <h5>RAM (Memory)</h5>
+                    <p>
+                      Memori sementara yang menyimpan data yang sedang diproses.
+                      Semakin besar RAM, semakin multitasking.
+                    </p>
+                  </div>
+                  <div class="hw-item">
+                    <i class="fas fa-hdd"></i>
+                    <h5>Storage (HDD/SSD)</h5>
+                    <p>
+                      Media penyimpanan data permanen. SSD lebih cepat dari HDD.
+                      Contoh: SSD NVMe 256GB.
+                    </p>
+                  </div>
+                  <div class="hw-item">
+                    <i class="fas fa-tv"></i>
+                    <h5>Motherboard</h5>
+                    <p>
+                      Papan sirkuit utama yang menghubungkan semua komponen
+                      komputer.
+                    </p>
+                  </div>
+                  <div class="hw-item">
+                    <i class="fas fa-bolt"></i>
+                    <h5>PSU (Power Supply)</h5>
+                    <p>
+                      Unit yang mengubah arus listrik AC menjadi DC untuk
+                      komponen komputer.
+                    </p>
+                  </div>
+                  <div class="hw-item">
+                    <i class="fas fa-fan"></i>
+                    <h5>VGA / GPU</h5>
+                    <p>
+                      Unit pemroses grafis yang menangani tampilan visual dan
+                      rendering.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="info-box">
+                  <i class="fas fa-lightbulb"></i>
+                  <div>
+                    <strong>💡 Tips:</strong> Untuk PC kantor/rumahan,
+                    spesifikasi minimal: Processor i3/Ryzen 3, RAM 8GB, SSD
+                    256GB sudah cukup.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>2. Sistem Operasi (Operating System)</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>Sistem Operasi (OS)</strong> adalah software yang
+                  mengelola hardware dan menyediakan layanan untuk program
+                  aplikasi.
+                </p>
+
+                <div class="os-comparison">
+                  <div class="os-card os-windows">
+                    <i class="fab fa-windows"></i>
+                    <h5>Windows</h5>
+                    <p>
+                      OS paling populer untuk desktop. Mudah digunakan, banyak
+                      software kompatibel.
+                    </p>
+                    <ul>
+                      <li>Windows 10/11 Home & Pro</li>
+                      <li>File system: NTFS, FAT32</li>
+                      <li>GUI-based (Graphical)</li>
+                    </ul>
+                  </div>
+                  <div class="os-card os-linux">
+                    <i class="fab fa-linux"></i>
+                    <h5>Linux</h5>
+                    <p>
+                      OS open-source, gratis, banyak digunakan di server dan
+                      jaringan.
+                    </p>
+                    <ul>
+                      <li>Ubuntu, Debian, CentOS, Rocky</li>
+                      <li>File system: ext4, XFS, Btrfs</li>
+                      <li>CLI & GUI, sangat customizable</li>
+                    </ul>
+                  </div>
+                  <div class="os-card os-mac">
+                    <i class="fab fa-apple"></i>
+                    <h5>macOS</h5>
+                    <p>OS untuk komputer Apple Macintosh. Berbasis Unix.</p>
+                    <ul>
+                      <li>macOS Sonoma, Ventura</li>
+                      <li>File system: APFS</li>
+                      <li>Ekosistem Apple terintegrasi</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <span
+                      ><i class="fas fa-terminal"></i> Terminal Linux - Cek
+                      informasi sistem</span
+                    >
+                    <button class="copy-btn" onclick="copyCode(this)">
+                      <i class="fas fa-copy"></i>
+                    </button>
+                  </div>
+                  <pre><code># Cek versi OS
+cat /etc/os-release
+
+# Cek spesifikasi hardware
+lshw -short
+
+# Cek penggunaan RAM
+free -h
+
+# Cek penggunaan disk
+df -h</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>3. BIOS dan UEFI</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>BIOS</strong> (Basic Input/Output System) dan
+                  <strong>UEFI</strong> (Unified Extensible Firmware Interface)
+                  adalah firmware yang berjalan pertama kali saat komputer
+                  dinyalakan.
+                </p>
+
+                <table class="info-table">
+                  <thead>
+                    <tr>
+                      <th>Fitur</th>
+                      <th>BIOS (Legacy)</th>
+                      <th>UEFI</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Interface</td>
+                      <td>Teks (keyboard only)</td>
+                      <td>Grafis (mouse support)</td>
+                    </tr>
+                    <tr>
+                      <td>Boot Time</td>
+                      <td>Lebih lambat</td>
+                      <td>Lebih cepat</td>
+                    </tr>
+                    <tr>
+                      <td>Partisi</td>
+                      <td>MBR (max 2TB)</td>
+                      <td>GPT (max 9.4 ZB)</td>
+                    </tr>
+                    <tr>
+                      <td>Keamanan</td>
+                      <td>Basic password</td>
+                      <td>Secure Boot</td>
+                    </tr>
+                    <tr>
+                      <td>Boot Drive</td>
+                      <td>Hingga 2.2TB</td>
+                      <td>Hingga 9.4 Zettabyte</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <div class="warning-box">
+                  <i class="fas fa-exclamation-triangle"></i>
+                  <div>
+                    <strong>⚠️ Penting:</strong> Saat instalasi OS, pastikan
+                    mode boot (Legacy/UEFI) sesuai dengan tipe partisi disk
+                    (MBR/GPT).
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MATERI: Jaringan Komputer -->
+          <div class="materi-panel" id="panel-jaringan">
+            <div class="materi-header">
+              <h3><i class="fas fa-network-wired"></i> Jaringan Komputer</h3>
+              <p>Memahami konsep dasar jaringan komputer</p>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>1. Apa itu Jaringan Komputer?</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>Jaringan komputer</strong> adalah dua atau lebih
+                  komputer yang saling terhubung untuk berbagi data, sumber
+                  daya, dan informasi.
+                </p>
+
+                <h5>Jenis-jenis Jaringan berdasarkan Area:</h5>
+                <div class="network-types">
+                  <div class="net-type">
+                    <div class="net-icon"><i class="fas fa-user"></i></div>
+                    <h5>PAN</h5>
+                    <span>Personal Area Network</span>
+                    <p>
+                      Area sangat kecil (1-10m). Contoh: Bluetooth, USB
+                      tethering.
+                    </p>
+                  </div>
+                  <div class="net-type">
+                    <div class="net-icon"><i class="fas fa-building"></i></div>
+                    <h5>LAN</h5>
+                    <span>Local Area Network</span>
+                    <p>
+                      Area gedung/kampus (100m-1km). Contoh: Jaringan lab
+                      sekolah, warnet.
+                    </p>
+                  </div>
+                  <div class="net-type">
+                    <div class="net-icon"><i class="fas fa-city"></i></div>
+                    <h5>MAN</h5>
+                    <span>Metropolitan Area Network</span>
+                    <p>
+                      Area kota (10-50km). Contoh: Jaringan antar kantor cabang
+                      dalam satu kota.
+                    </p>
+                  </div>
+                  <div class="net-type">
+                    <div class="net-icon">
+                      <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h5>WAN</h5>
+                    <span>Wide Area Network</span>
+                    <p>Area luas (antar kota/negara). Contoh: Internet.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>2. Topologi Jaringan</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  Topologi jaringan adalah cara menghubungkan komputer satu
+                  dengan yang lain.
+                </p>
+
+                <div class="topologi-grid">
+                  <div class="topologi-item">
+                    <div class="topo-visual topo-star">
+                      <div class="topo-center">
+                        <i class="fas fa-exchange-alt"></i>
+                      </div>
+                      <div class="topo-node n1">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node n2">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node n3">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node n4">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                    </div>
+                    <h5>⭐ Topologi Star</h5>
+                    <p>
+                      Semua komputer terhubung ke satu perangkat pusat
+                      (switch/hub). Paling umum digunakan.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro">✅ Mudah dikelola</span>
+                      <span class="con"
+                        >❌ Jika pusat mati, semua terputus</span
+                      >
+                    </div>
+                  </div>
+                  <div class="topologi-item">
+                    <div class="topo-visual topo-bus">
+                      <div class="bus-line"></div>
+                      <div class="topo-node bn1">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node bn2">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node bn3">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                    </div>
+                    <h5>🚌 Topologi Bus</h5>
+                    <p>
+                      Semua komputer terhubung ke satu kabel utama (backbone).
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro">✅ Hemat kabel</span>
+                      <span class="con">❌ Sulit troubleshooting</span>
+                    </div>
+                  </div>
+                  <div class="topologi-item">
+                    <div class="topo-visual topo-ring">
+                      <div class="topo-node rn1">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node rn2">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node rn3">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node rn4">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                    </div>
+                    <h5>⭕ Topologi Ring</h5>
+                    <p>
+                      Setiap komputer terhubung ke dua komputer berikutnya
+                      membentuk cincin.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro">✅ Tidak ada collision</span>
+                      <span class="con">❌ Satu putus, semua putus</span>
+                    </div>
+                  </div>
+                  <div class="topologi-item">
+                    <div class="topo-visual topo-mesh">
+                      <div class="topo-node mn1">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node mn2">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node mn3">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                      <div class="topo-node mn4">
+                        <i class="fas fa-desktop"></i>
+                      </div>
+                    </div>
+                    <h5>🕸️ Topologi Mesh</h5>
+                    <p>
+                      Setiap komputer terhubung langsung ke semua komputer
+                      lainnya.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro">✅ Paling reliable</span>
+                      <span class="con">❌ Boros kabel</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>3. Perangkat Jaringan</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <table class="info-table">
+                  <thead>
+                    <tr>
+                      <th>Perangkat</th>
+                      <th>Layer OSI</th>
+                      <th>Fungsi</th>
+                      <th>Contoh</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><i class="fas fa-exchange-alt"></i> Hub</td>
+                      <td>Layer 1 (Physical)</td>
+                      <td>Mengirim data ke semua port (broadcast)</td>
+                      <td>5-Port Hub</td>
+                    </tr>
+                    <tr>
+                      <td><i class="fas fa-random"></i> Switch</td>
+                      <td>Layer 2 (Data Link)</td>
+                      <td>Mengirim data berdasarkan MAC Address</td>
+                      <td>Cisco Catalyst 2960</td>
+                    </tr>
+                    <tr>
+                      <td><i class="fas fa-route"></i> Router</td>
+                      <td>Layer 3 (Network)</td>
+                      <td>Menghubungkan jaringan berbeda, routing IP</td>
+                      <td>MikroTik RB750Gr3</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <i class="fas fa-broadcast-tower"></i> Access Point
+                      </td>
+                      <td>Layer 2</td>
+                      <td>Menyediakan koneksi WiFi</td>
+                      <td>Ubiquiti UniFi AP</td>
+                    </tr>
+                    <tr>
+                      <td><i class="fas fa-firewall"></i> Firewall</td>
+                      <td>Layer 3-7</td>
+                      <td>Menyaring lalu lintas jaringan</td>
+                      <td>pfSense, Fortinet</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>4. Model OSI (7 Layer)</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  Model OSI (Open Systems Interconnection) adalah kerangka
+                  konseptual yang membagi fungsi jaringan menjadi 7 layer:
+                </p>
+
+                <div class="osi-layers">
+                  <div class="osi-layer layer-7">
+                    <div class="osi-number">7</div>
+                    <div class="osi-info">
+                      <strong>Application</strong> - Aplikasi pengguna (HTTP,
+                      FTP, SMTP, DNS)
+                    </div>
+                  </div>
+                  <div class="osi-layer layer-6">
+                    <div class="osi-number">6</div>
+                    <div class="osi-info">
+                      <strong>Presentation</strong> - Format data, enkripsi,
+                      kompresi (SSL/TLS, JPEG)
+                    </div>
+                  </div>
+                  <div class="osi-layer layer-5">
+                    <div class="osi-number">5</div>
+                    <div class="osi-info">
+                      <strong>Session</strong> - Mengelola koneksi antar
+                      aplikasi (NetBIOS, RPC)
+                    </div>
+                  </div>
+                  <div class="osi-layer layer-4">
+                    <div class="osi-number">4</div>
+                    <div class="osi-info">
+                      <strong>Transport</strong> - Pengiriman data end-to-end
+                      (TCP, UDP, Port)
+                    </div>
+                  </div>
+                  <div class="osi-layer layer-3">
+                    <div class="osi-number">3</div>
+                    <div class="osi-info">
+                      <strong>Network</strong> - Routing dan logical addressing
+                      (IP, ICMP, Router)
+                    </div>
+                  </div>
+                  <div class="osi-layer layer-2">
+                    <div class="osi-number">2</div>
+                    <div class="osi-info">
+                      <strong>Data Link</strong> - Framing, MAC Address, Switch
+                      (Ethernet, PPP)
+                    </div>
+                  </div>
+                  <div class="osi-layer layer-1">
+                    <div class="osi-number">1</div>
+                    <div class="osi-info">
+                      <strong>Physical</strong> - Sinyal elektrik, kabel,
+                      konektor (UTP, Fiber, Hub)
+                    </div>
+                  </div>
+                </div>
+
+                <div class="info-box">
+                  <i class="fas fa-lightbulb"></i>
+                  <div>
+                    <strong>💡 Cara Menghafal (dari Layer 7 ke 1):</strong>
+                    "<strong>A</strong>ll <strong>P</strong>eople
+                    <strong>S</strong>eem <strong>T</strong>o
+                    <strong>N</strong>eed <strong>D</strong>ata
+                    <strong>P</strong>rocessing"
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MATERI: IP Address & Subnetting -->
+          <div class="materi-panel" id="panel-ip-subnet">
+            <div class="materi-header">
+              <h3><i class="fas fa-globe"></i> IP Address & Subnetting</h3>
+              <p>Memahami pengalamatan IP dan teknik subnetting</p>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>1. Pengenalan IP Address</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>IP Address</strong> (Internet Protocol Address) adalah
+                  alamat numerik unik yang diberikan kepada setiap perangkat
+                  dalam jaringan.
+                </p>
+
+                <div class="ip-types">
+                  <div class="ip-type-card ipv4-card">
+                    <h4>📦 IPv4</h4>
+                    <p>32-bit, ditulis dalam 4 oktet desimal</p>
+                    <div class="code-block">
+                      <pre><code>192.168.1.1
+10.0.0.1
+172.16.0.1</code></pre>
+                    </div>
+                    <p><strong>Total:</strong> 2³² = ~4,3 miliar alamat</p>
+                    <p>
+                      <strong>Notasi:</strong> Dotted decimal (xxx.xxx.xxx.xxx)
+                    </p>
+                  </div>
+                  <div class="ip-type-card ipv6-card">
+                    <h4>📦 IPv6</h4>
+                    <p>128-bit, ditulis dalam heksadesimal</p>
+                    <div class="code-block">
+                      <pre><code>2001:0db8:85a3::8a2e:0370:7334
+fe80::1%lo0</code></pre>
+                    </div>
+                    <p><strong>Total:</strong> 2¹²⁸ = sangat besar!</p>
+                    <p><strong>Notasi:</strong> Hexadecimal dengan pemisah :</p>
+                  </div>
+                </div>
+
+                <h5>Kelas IP Address (IPv4):</h5>
+                <table class="info-table">
+                  <thead>
+                    <tr>
+                      <th>Kelas</th>
+                      <th>Range</th>
+                      <th>Subnet Default</th>
+                      <th>Jumlah Host</th>
+                      <th>Penggunaan</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>A</strong></td>
+                      <td>1.0.0.0 - 126.255.255.255</td>
+                      <td>255.0.0.0 (/8)</td>
+                      <td>~16,7 juta</td>
+                      <td>Jaringan sangat besar</td>
+                    </tr>
+                    <tr>
+                      <td><strong>B</strong></td>
+                      <td>128.0.0.0 - 191.255.255.255</td>
+                      <td>255.255.0.0 (/16)</td>
+                      <td>~65 ribu</td>
+                      <td>Jaringan menengah</td>
+                    </tr>
+                    <tr>
+                      <td><strong>C</strong></td>
+                      <td>192.0.0.0 - 223.255.255.255</td>
+                      <td>255.255.255.0 (/24)</td>
+                      <td>254</td>
+                      <td>Jaringan kecil (LAN)</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <h5>IP Private (Tidak Routable di Internet):</h5>
+                <div class="code-block">
+                  <pre><code>Kelas A: 10.0.0.0        - 10.255.255.255    (/8)
+Kelas B: 172.16.0.0      - 172.31.255.255   (/12)
+Kelas C: 192.168.0.0     - 192.168.255.255  (/16)
+Loopback: 127.0.0.1 (localhost)</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>2. Subnetting</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>Subnetting</strong> adalah teknik membagi jaringan
+                  besar menjadi beberapa jaringan kecil (subnet) untuk efisiensi
+                  dan keamanan.
+                </p>
+
+                <h5>
+                  Contoh Subnetting: 192.168.1.0/24 dibagi menjadi 4 subnet
+                </h5>
+
+                <table class="info-table">
+                  <thead>
+                    <tr>
+                      <th>Subnet</th>
+                      <th>Network Address</th>
+                      <th>Host Pertama</th>
+                      <th>Host Terakhir</th>
+                      <th>Broadcast</th>
+                      <th>CIDR</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Subnet 1</td>
+                      <td>192.168.1.0</td>
+                      <td>192.168.1.1</td>
+                      <td>192.168.1.62</td>
+                      <td>192.168.1.63</td>
+                      <td>/26</td>
+                    </tr>
+                    <tr>
+                      <td>Subnet 2</td>
+                      <td>192.168.1.64</td>
+                      <td>192.168.1.65</td>
+                      <td>192.168.1.126</td>
+                      <td>192.168.1.127</td>
+                      <td>/26</td>
+                    </tr>
+                    <tr>
+                      <td>Subnet 3</td>
+                      <td>192.168.1.128</td>
+                      <td>192.168.1.129</td>
+                      <td>192.168.1.190</td>
+                      <td>192.168.1.191</td>
+                      <td>/26</td>
+                    </tr>
+                    <tr>
+                      <td>Subnet 4</td>
+                      <td>192.168.1.192</td>
+                      <td>192.168.1.193</td>
+                      <td>192.168.1.254</td>
+                      <td>192.168.1.255</td>
+                      <td>/26</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <div class="info-box">
+                  <i class="fas fa-lightbulb"></i>
+                  <div>
+                    <strong>💡 Rumus Cepat:</strong>
+                    <br />• Jumlah subnet = 2^n (n = bit yang dipinjam) <br />•
+                    Jumlah host per subnet = 2^m - 2 (m = bit host tersisa)
+                    <br />• Subnet mask /26 = 255.255.255.192 <br />• Block size
+                    = 256 - 192 = 64
+                  </div>
+                </div>
+
+                <h5>Tabel CIDR Cepat:</h5>
+                <table class="info-table">
+                  <thead>
+                    <tr>
+                      <th>CIDR</th>
+                      <th>Subnet Mask</th>
+                      <th>Host Tersedia</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>/24</td>
+                      <td>255.255.255.0</td>
+                      <td>254</td>
+                    </tr>
+                    <tr>
+                      <td>/25</td>
+                      <td>255.255.255.128</td>
+                      <td>126</td>
+                    </tr>
+                    <tr>
+                      <td>/26</td>
+                      <td>255.255.255.192</td>
+                      <td>62</td>
+                    </tr>
+                    <tr>
+                      <td>/27</td>
+                      <td>255.255.255.224</td>
+                      <td>30</td>
+                    </tr>
+                    <tr>
+                      <td>/28</td>
+                      <td>255.255.255.240</td>
+                      <td>14</td>
+                    </tr>
+                    <tr>
+                      <td>/29</td>
+                      <td>255.255.255.248</td>
+                      <td>6</td>
+                    </tr>
+                    <tr>
+                      <td>/30</td>
+                      <td>255.255.255.252</td>
+                      <td>2</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- MATERI: Routing -->
+          <div class="materi-panel" id="panel-routing">
+            <div class="materi-header">
+              <h3><i class="fas fa-route"></i> Routing</h3>
+              <p>Memahami cara data berpindah antar jaringan</p>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>1. Konsep Dasar Routing</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>Routing</strong> adalah proses menentukan jalur
+                  terbaik untuk mengirimkan paket data dari sumber ke tujuan
+                  melalui satu atau lebih jaringan.
+                </p>
+
+                <h5>Jenis-jenis Routing:</h5>
+                <div class="routing-types">
+                  <div class="routing-card">
+                    <h5>📝 Static Routing</h5>
+                    <p>Rute dikonfigurasi manual oleh administrator.</p>
+                    <ul>
+                      <li>Cocok untuk jaringan kecil</li>
+                      <li>Tidak ada overhead protokol</li>
+                      <li>Harus dikonfigurasi ulang jika topologi berubah</li>
+                    </ul>
+                    <div class="code-block">
+                      <div class="code-header"><span>MikroTik</span></div>
+                      <pre><code>/ip route add dst-address=192.168.2.0/24 gateway=10.0.0.2</code></pre>
+                    </div>
+                  </div>
+                  <div class="routing-card">
+                    <h5>🔄 Dynamic Routing</h5>
+                    <p>
+                      Rute dipelajari otomatis menggunakan protokol routing.
+                    </p>
+                    <ul>
+                      <li>Cocok untuk jaringan besar</li>
+                      <li>Otomatis adaptif terhadap perubahan</li>
+                      <li>Ada overhead protokol</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>2. Protokol Routing Dinamis</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <table class="info-table">
+                  <thead>
+                    <tr>
+                      <th>Protokol</th>
+                      <th>Tipe</th>
+                      <th>Algoritma</th>
+                      <th>Administrative Distance</th>
+                      <th>Kegunaan</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>RIP</strong></td>
+                      <td>Distance Vector</td>
+                      <td>Bellman-Ford</td>
+                      <td>120</td>
+                      <td>Jaringan kecil, legacy</td>
+                    </tr>
+                    <tr>
+                      <td><strong>OSPF</strong></td>
+                      <td>Link State</td>
+                      <td>Dijkstra (SPF)</td>
+                      <td>110</td>
+                      <td>Jaringan enterprise</td>
+                    </tr>
+                    <tr>
+                      <td><strong>EIGRP</strong></td>
+                      <td>Hybrid</td>
+                      <td>DUAL</td>
+                      <td>90</td>
+                      <td>Jaringan Cisco</td>
+                    </tr>
+                    <tr>
+                      <td><strong>BGP</strong></td>
+                      <td>Path Vector</td>
+                      <td>Path Vector</td>
+                      <td>20 (eBGP)</td>
+                      <td>Internet/ISP</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <span>Cisco IOS - Konfigurasi OSPF</span>
+                  </div>
+                  <pre><code>Router(config)# router ospf 1
+Router(config-router)# network 192.168.1.0 0.0.0.255 area 0
+Router(config-router)# network 10.0.0.0 0.0.0.3 area 0
+Router(config-router)# end
+Router# show ip ospf neighbor</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>3. NAT (Network Address Translation)</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>NAT</strong> menerjemahkan alamat IP private ke IP
+                  public agar bisa mengakses internet.
+                </p>
+
+                <div class="info-box">
+                  <i class="fas fa-exchange-alt"></i>
+                  <div>
+                    <strong>Alur NAT:</strong><br />
+                    PC (192.168.1.10) → Router (NAT) → Internet
+                    (203.142.xx.xx)<br />
+                    Router mengganti IP sumber dari private ke public.
+                  </div>
+                </div>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <span>MikroTik - Konfigurasi NAT/Masquerade</span>
+                  </div>
+                  <pre><code>/ip firewall nat add chain=srcnat out-interface=ether1 \
+    action=masquerade comment="NAT ke Internet"</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MATERI: Server -->
+          <div class="materi-panel" id="panel-server">
+            <div class="materi-header">
+              <h3><i class="fas fa-server"></i> Server</h3>
+              <p>Konfigurasi layanan server jaringan</p>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>1. DHCP Server</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>DHCP</strong> (Dynamic Host Configuration Protocol)
+                  secara otomatis memberikan IP Address kepada client.
+                </p>
+
+                <h5>Proses DHCP (DORA):</h5>
+                <div class="dora-process">
+                  <div class="dora-step">
+                    <div class="dora-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h5>1. Discover</h5>
+                    <p>Client broadcast mencari DHCP Server</p>
+                  </div>
+                  <div class="dora-arrow">→</div>
+                  <div class="dora-step">
+                    <div class="dora-icon">
+                      <i class="fas fa-hand-paper"></i>
+                    </div>
+                    <h5>2. Offer</h5>
+                    <p>Server menawarkan IP Address</p>
+                  </div>
+                  <div class="dora-arrow">→</div>
+                  <div class="dora-step">
+                    <div class="dora-icon">
+                      <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h5>3. Request</h5>
+                    <p>Client meminta IP yang ditawarkan</p>
+                  </div>
+                  <div class="dora-arrow">→</div>
+                  <div class="dora-step">
+                    <div class="dora-icon">
+                      <i class="fas fa-check-double"></i>
+                    </div>
+                    <h5>4. Acknowledge</h5>
+                    <p>Server mengkonfirmasi dan mengikat IP</p>
+                  </div>
+                </div>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <span>MikroTik - DHCP Server</span>
+                  </div>
+                  <pre><code>/ip pool add name=dhcp-pool ranges=192.168.1.100-192.168.1.200
+
+/ip dhcp-server add name=dhcp-lan interface=ether2 \
+    address-pool=dhcp-pool disabled=no
+
+/ip dhcp-server network add address=192.168.1.0/24 \
+    gateway=192.168.1.1 dns-server=8.8.8.8</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>2. DNS Server</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>DNS</strong> (Domain Name System) menerjemahkan nama
+                  domain (contoh: google.com) menjadi IP Address.
+                </p>
+
+                <div class="info-box">
+                  <i class="fas fa-lightbulb"></i>
+                  <div>
+                    <strong>💡 Analogi:</strong> DNS seperti buku telepon
+                    internet. Kamu ingat nama (domain), DNS mencarikan nomornya
+                    (IP).
+                  </div>
+                </div>
+
+                <table class="info-table">
+                  <thead>
+                    <tr>
+                      <th>Record Type</th>
+                      <th>Fungsi</th>
+                      <th>Contoh</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>A</strong></td>
+                      <td>Domain → IPv4</td>
+                      <td>example.com → 93.184.216.34</td>
+                    </tr>
+                    <tr>
+                      <td><strong>AAAA</strong></td>
+                      <td>Domain → IPv6</td>
+                      <td>example.com → 2606:2800:220::</td>
+                    </tr>
+                    <tr>
+                      <td><strong>CNAME</strong></td>
+                      <td>Alias domain</td>
+                      <td>www → example.com</td>
+                    </tr>
+                    <tr>
+                      <td><strong>MX</strong></td>
+                      <td>Mail server</td>
+                      <td>mail.example.com</td>
+                    </tr>
+                    <tr>
+                      <td><strong>NS</strong></td>
+                      <td>Name server</td>
+                      <td>ns1.example.com</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <span>Linux - Konfigurasi BIND9 DNS</span>
+                  </div>
+                  <pre><code># Install BIND9
+sudo apt install bind9
+
+# Edit zone file
+sudo nano /etc/bind/db.example.com
+
+# Test DNS
+nslookup example.com 192.168.1.1
+dig example.com</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>3. Web Server (Apache/Nginx)</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>Web Server</strong> adalah software yang melayani
+                  permintaan HTTP dari client (browser) dan mengirimkan halaman
+                  web.
+                </p>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <span>Linux - Install & Konfigurasi Apache</span>
+                  </div>
+                  <pre><code># Install Apache
+sudo apt update
+sudo apt install apache2
+
+# Aktifkan service
+sudo systemctl enable apache2
+sudo systemctl start apache2
+
+# Cek status
+sudo systemctl status apache2
+
+# Buat halaman web
+sudo nano /var/www/html/index.html
+
+# Akses via browser:
+# http://192.168.1.1</code></pre>
+                </div>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <span>Linux - Install & Konfigurasi Nginx</span>
+                  </div>
+                  <pre><code># Install Nginx
+sudo apt install nginx
+
+# Aktifkan service
+sudo systemctl enable nginx
+sudo systemctl start nginx
+
+# Konfigurasi virtual host
+sudo nano /etc/nginx/sites-available/mysite
+
+# Test konfigurasi
+sudo nginx -t
+sudo systemctl reload nginx</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MATERI: Keamanan Jaringan -->
+          <div class="materi-panel" id="panel-keamanan">
+            <div class="materi-header">
+              <h3><i class="fas fa-shield-alt"></i> Keamanan Jaringan</h3>
+              <p>Proteksi dan pengamanan infrastruktur jaringan</p>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>1. Firewall</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>Firewall</strong> adalah sistem keamanan yang
+                  mengontrol lalu lintas jaringan berdasarkan aturan yang
+                  ditentukan.
+                </p>
+
+                <h5>Jenis Firewall:</h5>
+                <div class="firewall-types">
+                  <div class="fw-type">
+                    <i class="fas fa-filter"></i>
+                    <h5>Packet Filtering</h5>
+                    <p>Menyaring berdasarkan IP, port, protokol (Layer 3-4)</p>
+                  </div>
+                  <div class="fw-type">
+                    <i class="fas fa-search"></i>
+                    <h5>Stateful Inspection</h5>
+                    <p>Memantau status koneksi aktif</p>
+                  </div>
+                  <div class="fw-type">
+                    <i class="fas fa-layer-group"></i>
+                    <h5>Application Layer</h5>
+                    <p>Menyfilter hingga level aplikasi (Layer 7)</p>
+                  </div>
+                  <div class="fw-type">
+                    <i class="fas fa-user-shield"></i>
+                    <h5>Next-Gen Firewall</h5>
+                    <p>Integrasi IDS/IPS, Deep Packet Inspection</p>
+                  </div>
+                </div>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <span>iptables - Firewall Linux</span>
+                  </div>
+                  <pre><code># Blokir semua traffic masuk
+iptables -P INPUT DROP
+
+# Izinkan traffic yang sudah established
+iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+
+# Izinkan SSH (port 22)
+iptables -A INPUT -p tcp --dport 22 -j ACCEPT
+
+# Izinkan HTTP (port 80)
+iptables -A INPUT -p tcp --dport 80 -j ACCEPT
+
+# Izinkan HTTPS (port 443)
+iptables -A INPUT -p tcp --dport 443 -j ACCEPT
+
+# Simpan aturan
+iptables-save > /etc/iptables.rules</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>2. VPN (Virtual Private Network)</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <p>
+                  <strong>VPN</strong> membuat tunnel terenkripsi melalui
+                  jaringan publik (internet) sehingga komunikasi menjadi privat
+                  dan aman.
+                </p>
+
+                <div class="vpn-comparison">
+                  <div class="vpn-card">
+                    <h5>🔒 Site-to-Site VPN</h5>
+                    <p>
+                      Menghubungkan dua jaringan kantor secara aman melalui
+                      internet.
+                    </p>
+                    <p><strong>Contoh:</strong> Kantor Pusat ↔ Kantor Cabang</p>
+                    <p><strong>Protokol:</strong> IPsec, GRE</p>
+                  </div>
+                  <div class="vpn-card">
+                    <h5>👤 Remote Access VPN</h5>
+                    <p>
+                      Memungkinkan individu mengakses jaringan perusahaan dari
+                      jarak jauh.
+                    </p>
+                    <p><strong>Contoh:</strong> WFH karyawan → Kantor</p>
+                    <p><strong>Protokol:</strong> OpenVPN, PPTP, L2TP</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MATERI: Troubleshooting -->
+          <div class="materi-panel" id="panel-troubleshooting">
+            <div class="materi-header">
+              <h3><i class="fas fa-wrench"></i> Troubleshooting</h3>
+              <p>Diagnosa dan perbaikan masalah jaringan</p>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>1. Perintah Dasar Troubleshooting</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <table class="info-table">
+                  <thead>
+                    <tr>
+                      <th>Perintah</th>
+                      <th>Fungsi</th>
+                      <th>Contoh</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code>ping</code></td>
+                      <td>Mengecek konektivitas ke host</td>
+                      <td><code>ping 8.8.8.8</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>ipconfig / ifconfig</code></td>
+                      <td>Melihat konfigurasi IP</td>
+                      <td><code>ipconfig /all</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>tracert / traceroute</code></td>
+                      <td>Melacak jalur paket</td>
+                      <td><code>tracert google.com</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>nslookup / dig</code></td>
+                      <td>Mengecek DNS</td>
+                      <td><code>nslookup google.com</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>netstat</code></td>
+                      <td>Melihat koneksi aktif</td>
+                      <td><code>netstat -an</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>arp -a</code></td>
+                      <td>Melihat tabel ARP</td>
+                      <td><code>arp -a</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>ip a</code></td>
+                      <td>Melihat IP (Linux)</td>
+                      <td><code>ip addr show</code></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="materi-card">
+              <div class="materi-card-header" onclick="toggleMateri(this)">
+                <h4>2. Langkah Troubleshooting Sistematis</h4>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="materi-card-body">
+                <div class="troubleshoot-steps">
+                  <div class="ts-step">
+                    <div class="ts-number">1</div>
+                    <div class="ts-content">
+                      <h5>Identifikasi Masalah</h5>
+                      <p>
+                        Apa gejalanya? Kapan mulai terjadi? Siapa yang
+                        terdampak?
+                      </p>
+                    </div>
+                  </div>
+                  <div class="ts-step">
+                    <div class="ts-number">2</div>
+                    <div class="ts-content">
+                      <h5>Buat Teori Penyebab</h5>
+                      <p>Apakah masalah di kabel, IP, router, atau server?</p>
+                    </div>
+                  </div>
+                  <div class="ts-step">
+                    <div class="ts-number">3</div>
+                    <div class="ts-content">
+                      <h5>Uji Teori</h5>
+                      <p>Ping gateway → Ping DNS → Ping internet</p>
+                    </div>
+                  </div>
+                  <div class="ts-step">
+                    <div class="ts-number">4</div>
+                    <div class="ts-content">
+                      <h5>Buat Rencana Aksi</h5>
+                      <p>Tentukan solusi dan langkah perbaikannya</p>
+                    </div>
+                  </div>
+                  <div class="ts-step">
+                    <div class="ts-number">5</div>
+                    <div class="ts-content">
+                      <h5>Implementasi & Verifikasi</h5>
+                      <p>Terapkan solusi dan pastikan masalah teratasi</p>
+                    </div>
+                  </div>
+                  <div class="ts-step">
+                    <div class="ts-number">6</div>
+                    <div class="ts-content">
+                      <h5>Dokumentasi</h5>
+                      <p>Catat masalah dan solusi untuk referensi masa depan</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HALAMAN SIMULASI ========== -->
+    <section id="simulasi" class="section">
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-flask"></i> Simulasi & Tools
+        </h2>
+        <p class="section-subtitle">
+          Coba tools interaktif untuk membantu belajar TKJ
+        </p>
+
+        <div class="simulasi-grid">
+          <!-- Tool 1: IP Validator -->
+          <div class="simulasi-card">
+            <div class="sim-card-header">
+              <i class="fas fa-check-circle"></i>
+              <h3>Validasi IP Address</h3>
+            </div>
+            <div class="sim-card-body">
+              <p>
+                Masukkan alamat IPv4 untuk mengecek apakah valid atau tidak.
+              </p>
+              <div class="input-group">
+                <input
+                  type="text"
+                  id="ip-input"
+                  placeholder="Contoh: 192.168.1.1"
+                  maxlength="15"
+                />
+                <button class="btn btn-primary" onclick="validateIP()">
+                  <i class="fas fa-search"></i> Cek IP
+                </button>
+              </div>
+              <div id="ip-result" class="sim-result"></div>
+            </div>
+          </div>
+
+          <!-- Tool 2: Subnet Calculator -->
+          <div class="simulasi-card">
+            <div class="sim-card-header">
+              <i class="fas fa-calculator"></i>
+              <h3>Kalkulator Subnet</h3>
+            </div>
+            <div class="sim-card-body">
+              <p>Hitung informasi subnet dari IP Address dan CIDR.</p>
+              <div class="input-group">
+                <input
+                  type="text"
+                  id="subnet-ip"
+                  placeholder="IP Address: 192.168.1.0"
+                />
+              </div>
+              <div class="input-group">
+                <select id="subnet-cidr">
+                  <option value="24">/24 (255.255.255.0) - 254 host</option>
+                  <option value="25">/25 (255.255.255.128) - 126 host</option>
+                  <option value="26">/26 (255.255.255.192) - 62 host</option>
+                  <option value="27">/27 (255.255.255.224) - 30 host</option>
+                  <option value="28">/28 (255.255.255.240) - 14 host</option>
+                  <option value="29">/29 (255.255.255.248) - 6 host</option>
+                  <option value="30">/30 (255.255.255.252) - 2 host</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" onclick="calculateSubnet()">
+                <i class="fas fa-calculator"></i> Hitung
+              </button>
+              <div id="subnet-result" class="sim-result"></div>
+            </div>
+          </div>
+
+          <!-- Tool 3: Binary Converter -->
+          <div class="simulasi-card">
+            <div class="sim-card-header">
+              <i class="fas fa-hashtag"></i>
+              <h3>Decimal ↔ Binary</h3>
+            </div>
+            <div class="sim-card-body">
+              <p>
+                Konversi antara bilangan desimal dan biner (penting untuk
+                subnetting).
+              </p>
+              <div class="input-group">
+                <input
+                  type="number"
+                  id="decimal-input"
+                  placeholder="Desimal: 192"
+                  min="0"
+                  max="255"
+                />
+                <button class="btn btn-primary" onclick="decimalToBinary()">
+                  <i class="fas fa-arrow-right"></i> ke Binary
+                </button>
+              </div>
+              <div class="input-group">
+                <input
+                  type="text"
+                  id="binary-input"
+                  placeholder="Binary: 11000000"
+                  maxlength="8"
+                />
+                <button class="btn btn-primary" onclick="binaryToDecimal()">
+                  <i class="fas fa-arrow-left"></i> ke Decimal
+                </button>
+              </div>
+              <div id="converter-result" class="sim-result"></div>
+            </div>
+          </div>
+
+          <!-- Tool 4: Port Checker Info -->
+          <div class="simulasi-card">
+            <div class="sim-card-header">
+              <i class="fas fa-plug"></i>
+              <h3>Info Port Umum</h3>
+            </div>
+            <div class="sim-card-body">
+              <p>
+                Pilih nomor port untuk melihat informasi layanan yang
+                menggunakannya.
+              </p>
+              <div class="input-group">
+                <select id="port-select" onchange="showPortInfo()">
+                  <option value="">-- Pilih Port --</option>
+                  <option value="20">20 - FTP Data</option>
+                  <option value="21">21 - FTP Control</option>
+                  <option value="22">22 - SSH</option>
+                  <option value="23">23 - Telnet</option>
+                  <option value="25">25 - SMTP</option>
+                  <option value="53">53 - DNS</option>
+                  <option value="67">67 - DHCP Server</option>
+                  <option value="68">68 - DHCP Client</option>
+                  <option value="80">80 - HTTP</option>
+                  <option value="110">110 - POP3</option>
+                  <option value="143">143 - IMAP</option>
+                  <option value="443">443 - HTTPS</option>
+                  <option value="3306">3306 - MySQL</option>
+                  <option value="3389">3389 - RDP</option>
+                  <option value="5432">5432 - PostgreSQL</option>
+                  <option value="8080">8080 - HTTP Proxy</option>
+                </select>
+              </div>
+              <div id="port-result" class="sim-result"></div>
+            </div>
+          </div>
+
+          <!-- Tool 5: Network Ping Simulator -->
+          <div class="simulasi-card full-width">
+            <div class="sim-card-header">
+              <i class="fas fa-satellite-dish"></i>
+              <h3>Simulasi Ping</h3>
+            </div>
+            <div class="sim-card-body">
+              <p>
+                Simulasi perintah ping ke berbagai alamat untuk belajar
+                troubleshooting.
+              </p>
+              <div class="ping-controls">
+                <div class="input-group">
+                  <select id="ping-target">
+                    <option value="127.0.0.1">127.0.0.1 (Loopback)</option>
+                    <option value="192.168.1.1">192.168.1.1 (Gateway)</option>
+                    <option value="8.8.8.8">8.8.8.8 (Google DNS)</option>
+                    <option value="1.1.1.1">1.1.1.1 (Cloudflare DNS)</option>
+                    <option value="192.168.1.100">
+                      192.168.1.100 (Client - offline)
+                    </option>
+                  </select>
+                  <button
+                    class="btn btn-primary"
+                    id="ping-btn"
+                    onclick="simulatePing()"
+                  >
+                    <i class="fas fa-play"></i> Mulai Ping
+                  </button>
+                  <button class="btn btn-danger" onclick="stopPing()">
+                    <i class="fas fa-stop"></i> Stop
+                  </button>
+                </div>
+              </div>
+              <div id="ping-output" class="ping-terminal"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HALAMAN QUIZ ========== -->
+    <section id="quiz" class="section">
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-question-circle"></i> Quiz TKJ
+        </h2>
+        <p class="section-subtitle">
+          Uji pemahaman materi jaringan komputer kamu!
+        </p>
+
+        <!-- Quiz Start Screen -->
+        <div id="quiz-start" class="quiz-container">
+          <div class="quiz-intro">
+            <div class="quiz-icon"><i class="fas fa-trophy"></i></div>
+            <h3>Siap Menguji Pengetahuan?</h3>
+            <p>Quiz ini berisi 10 soal pilihan ganda seputar materi TKJ.</p>
+            <div class="quiz-info">
+              <div class="quiz-info-item">
+                <i class="fas fa-question"></i>
+                <span>10 Soal</span>
+              </div>
+              <div class="quiz-info-item">
+                <i class="fas fa-clock"></i>
+                <span>Tanpa Batas Waktu</span>
+              </div>
+              <div class="quiz-info-item">
+                <i class="fas fa-star"></i>
+                <span>Skor Min. 70% Lulus</span>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-lg" onclick="startQuiz()">
+              <i class="fas fa-play"></i> Mulai Quiz
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Questions -->
+        <div id="quiz-game" class="quiz-container" style="display: none">
+          <div class="quiz-header">
+            <div class="quiz-progress">
+              <div class="quiz-progress-bar">
+                <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+              </div>
+              <span id="quiz-progress-text">Soal 1 dari 10</span>
+            </div>
+            <div class="quiz-score-display">
+              <i class="fas fa-star"></i>
+              <span id="current-score">0</span>
+            </div>
+          </div>
+
+          <div class="quiz-question-container">
+            <div class="quiz-question" id="quiz-question"></div>
+            <div class="quiz-options" id="quiz-options"></div>
+            <div id="quiz-feedback" class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-nav">
+            <button
+              class="btn btn-primary"
+              id="quiz-next-btn"
+              onclick="nextQuestion()"
+              style="display: none"
+            >
+              Soal Berikutnya <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Result -->
+        <div id="quiz-result" class="quiz-container" style="display: none">
+          <div class="result-card">
+            <div class="result-icon" id="result-icon"></div>
+            <h3 id="result-title"></h3>
+            <div class="result-score" id="result-score"></div>
+            <p id="result-message"></p>
+            <div class="result-details" id="result-details"></div>
+            <button class="btn btn-primary btn-lg" onclick="restartQuiz()">
+              <i class="fas fa-redo"></i> Ulangi Quiz
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HALAMAN TENTANG ========== -->
+    <section id="tentang" class="section">
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-info-circle"></i> Tentang ENGGZTKJ
+        </h2>
+
+        <div class="tentang-content">
+          <div class="tentang-main">
+            <div class="tentang-logo"></div>
+            <div class="logo-icon">
+              <img src="logo4.png" alt="logo4" />
+            </div>
+            <h3>ENGGZTKJ - Teknik Aplikasi dan Jaringan Indonesia</h3>
+            <p class="tentang-desc">
+              ENGGZTKJ adalah platform edukasi online yang dirancang khusus
+              untuk siswa SMK jurusan
+              <strong>Teknik Komputer dan Jaringan (TKJ)</strong>. Platform ini
+              menyediakan materi pembelajaran yang terstruktur, simulasi
+              interaktif, dan quiz untuk menguji pemahaman.
+            </p>
+
+            <div class="tentang-visi">
+              <div class="visi-item">
+                <i class="fas fa-bullseye"></i>
+                <div>
+                  <h5>Visi</h5>
+                  <p>
+                    Menjadi platform belajar TKJ terbaik dan terlengkap di
+                    Indonesia.
+                  </p>
+                </div>
+              </div>
+              <div class="visi-item">
+                <i class="fas fa-rocket"></i>
+                <div>
+                  <h5>Misi</h5>
+                  <p>
+                    Memudahkan siswa TKJ memahami konsep jaringan dari dasar
+                    hingga mahir dengan cara yang interaktif dan menyenangkan.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="tentang-features">
+              <h4>Fitur Utama ENGGZTKJ:</h4>
+              <div class="fitur-list">
+                <div class="fitur-item">
+                  <i class="fas fa-check-circle"></i> Materi lengkap dari dasar
+                  hingga lanjut
+                </div>
+                <div class="fitur-item">
+                  <i class="fas fa-check-circle"></i> Simulasi jaringan
+                  interaktif
+                </div>
+                <div class="fitur-item">
+                  <i class="fas fa-check-circle"></i> Quiz dengan scoring
+                  otomatis
+                </div>
+                <div class="fitur-item">
+                  <i class="fas fa-check-circle"></i> Tools TKJ (IP Validator,
+                  Subnet Calculator)
+                </div>
+                <div class="fitur-item">
+                  <i class="fas fa-check-circle"></i> Responsive design (HP &
+                  Laptop)
+                </div>
+                <div class="fitur-item">
+                  <i class="fas fa-check-circle"></i> Dark mode untuk kenyamanan
+                  mata
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tentang-sidebar">
+            <div class="tech-stack-card">
+              <h4><i class="fas fa-code"></i> Teknologi yang Digunakan</h4>
+              <div class="tech-list">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Font Awesome</span>
+                <span class="tech-tag">Google Fonts</span>
+              </div>
+            </div>
+
+            <div class="target-card">
+              <h4><i class="fas fa-users"></i> Target Pengguna</h4>
+              <ul>
+                <li>Siswa SMK Jurusan TKJ</li>
+                <li>Peserta didik TKJ tingkat pemula</li>
+                <li>Peserta didik TKJ tingkat menengah</li>
+                <li>Guru TKJ sebagai bahan ajar</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HALAMAN KONTAK ========== -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <h2 class="section-title"><i class="fas fa-envelope"></i> Kontak</h2>
+        <p class="section-subtitle">Ada pertanyaan atau saran? Hubungi kami!</p>
+
+        <div class="kontak-wrapper">
+          <div class="kontak-info">
+            <h3>Hubungi Kami</h3>
+            <p>
+              Jangan ragu untuk menghubungi kami jika ada pertanyaan seputar
+              materi atau platform TAXI.
+            </p>
+
+            <div class="kontak-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h5>Email</h5>
+                <p>haerhadi906@gmail.com</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h5>Telepon</h5>
+                <p>+62 831-3692-7056</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h5>Lokasi</h5>
+                <p>Indonesia</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h5>Jam Operasional</h5>
+                <p>Senin - Jumat, 08:00 - 17:00 WIB</p>
+              </div>
+            </div>
+
+            <div class="sosmed-links">
+              <a href="#" class="sosmed-link"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="sosmed-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="sosmed-link"><i class="fab fa-github"></i></a>
+              <a href="#" class="sosmed-link"><i class="fab fa-discord"></i></a>
+            </div>
+          </div>
+
+          <div class="kontak-form-wrapper">
+            <form id="kontak-form" onsubmit="submitKontak(event)">
+              <div class="form-group">
+                <label for="nama"
+                  ><i class="fas fa-user"></i> Nama Lengkap</label
+                >
+                <input
+                  type="text"
+                  id="nama"
+                  placeholder="Masukkan nama lengkap"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Masukkan email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="subjek"><i class="fas fa-tag"></i> Subjek</label>
+                <select id="subjek">
+                  <option value="pertanyaan">Pertanyaan Materi</option>
+                  <option value="saran">Saran & Masukan</option>
+                  <option value="laporan">Laporan Bug</option>
+                  <option value="lainnya">Lainnya</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pesan"><i class="fas fa-comment"></i> Pesan</label>
+                <textarea
+                  id="pesan"
+                  rows="5"
+                  placeholder="Tulis pesan kamu di sini..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                <i class="fas fa-paper-plane"></i> Kirim Pesan
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <span class="logo-icon"></span>
+              <div class="logo-icon">
+                <img src="logo3.png" alt="logo3" />
+              </div>
+              <span class="logo-text">enggztkj</span>
+            </div>
+            <p>
+              Teknik Aplikasi dan Jaringan Indonesia - Platform belajar TKJ dari
+              nol sampai mahir.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#materi">Materi</a></li>
+              <li><a href="#simulasi">Simulasi</a></li>
+              <li><a href="#quiz">Quiz</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Materi</h4>
+            <ul>
+              <li>
+                <a href="#materi" onclick="switchTab('dasar-komputer')"
+                  >Dasar Komputer</a
+                >
+              </li>
+              <li>
+                <a href="#materi" onclick="switchTab('jaringan')"
+                  >Jaringan Komputer</a
+                >
+              </li>
+              <li>
+                <a href="#materi" onclick="switchTab('ip-subnet')"
+                  >IP & Subnetting</a
+                >
+              </li>
+              <li>
+                <a href="#materi" onclick="switchTab('server')">Server</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Kontak</h4>
+            <ul>
+              <li><i class="fas fa-envelope"></i> haerhadi906@gmail.com</li>
+              <li><i class="fas fa-phone"></i> +62 831-3692-7056</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 enggztkj- Teknik Aplikasi dan Jaringan Indonesia. All
+            rights reserved.
+          </p>
+          <p>Dibuat dengan ❤️ untuk siswa SMK TKJ Indonesia</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========== SCROLL TO TOP ========== -->
+    <button id="scroll-top" aria-label="Scroll to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Link ke file JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
